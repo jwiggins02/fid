@@ -1,0 +1,112 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+
+body {
+    background-color: #eef1f5;
+    color: #283342;
+    font-family: Roboto, Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+}
+
+header {
+    background-color: #20344e;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+h1 {
+    font-size: 2em;
+    margin: 0;
+}
+
+h2 {
+    color: #20344e;
+    border-bottom: 2px solid #dce3eb;
+    padding-bottom: 8px;
+}
+
+nav {
+    margin-top: 20px;
+}
+
+nav a {
+    color: white;
+    margin: 0 8px;
+    display: inline-block;
+}
+
+main {
+    max-width: 900px;
+    margin: 25px auto;
+    padding: 0 15px;
+}
+
+section {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 6px;
+}
+
+li {
+    margin-bottom: 5px;
+}
+
+a {
+    color: #24578a;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+.gallery {
+    text-align: center;
+}
+
+.gallery figure {
+    display: inline-block;
+    margin: 10px;
+}
+
+.gallery img {
+    width: 175px;
+    height: 175px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.gallery a:hover img {
+    opacity: 0.8;
+}
+
+footer {
+    background-color: #20344e;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+.work-page {
+    text-align: center;
+}
+
+.work-page img {
+    max-width: 90%;
+    height: auto;
+    margin-top: 25px;
+}
+
+.back-button {
+    display: inline-block;
+    background-color: #20344e;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+}
+
+.back-button:hover {
+    background-color: #345a82;
+}
